@@ -569,7 +569,7 @@ export default function Home() {
               <p className="text-slate-700 dark:text-slate-300">
                 HITS là phương pháp trading tổng hợp kết hợp thế mạnh của Wyckoff, Dow, Gann, Elliott Wave, và Merrill. Hệ thống này cung cấp một cách tiếp cận toàn diện với xác nhận đa chiều, quản lý rủi ro chặt chẽ, và khả năng thích ứng cao.
               </p>
-              <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
+              <div className="grid grid-cols-1 md:grid-cols-3 gap-4">
                 <Link href="/hits-overview">
                   <a className="block">
                     <Card className="border-slate-200 dark:border-slate-800 hover:shadow-lg transition-shadow cursor-pointer">
@@ -590,6 +590,18 @@ export default function Home() {
                       </CardHeader>
                       <CardContent className="text-sm text-slate-600 dark:text-slate-400">
                         <p>Công cụ tương tác để tính Signal Score và phân tích giao dịch</p>
+                      </CardContent>
+                    </Card>
+                  </a>
+                </Link>
+                <Link href="/system-requirements">
+                  <a className="block">
+                    <Card className="border-slate-200 dark:border-slate-800 hover:shadow-lg transition-shadow cursor-pointer">
+                      <CardHeader className="pb-3">
+                        <CardTitle className="text-base">📋 Yêu cầu Hệ thống</CardTitle>
+                      </CardHeader>
+                      <CardContent className="text-sm text-slate-600 dark:text-slate-400">
+                        <p>Checklist chi tiết & tình trạng hoàn thành (31%)</p>
                       </CardContent>
                     </Card>
                   </a>
