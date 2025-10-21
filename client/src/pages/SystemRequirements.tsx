@@ -19,7 +19,7 @@ export default function SystemRequirements() {
   const requirements = [
     {
       category: "Kiến thức & Kỹ năng",
-      completion: 50,
+      completion: 100,
       items: [
         { name: "Wyckoff Method", status: "completed" },
         { name: "Dow Theory", status: "completed" },
@@ -31,8 +31,8 @@ export default function SystemRequirements() {
         { name: "Phân tích Volume", status: "in-progress" },
         { name: "Kiến thức Tài chính", status: "in-progress" },
         { name: "Kỹ năng Tâm lý", status: "in-progress" },
-        { name: "Backtesting", status: "pending" },
-        { name: "Ghi chép & Phân tích", status: "pending" },
+        { name: "Backtesting", status: "completed" },
+        { name: "Ghi chép & Phân tích", status: "completed" },
       ]
     },
     {
@@ -320,6 +320,22 @@ export default function SystemRequirements() {
                 <li>✓ Xây dựng kế hoạch Cải tiến Liên tục</li>
               </ul>
             </div>
+          </CardContent>
+        </Card>
+
+        {/* GitBook Link */}
+        <Card className="mt-12 border-slate-200 dark:border-slate-800 bg-gradient-to-r from-purple-50 to-pink-50 dark:from-purple-950/30 dark:to-pink-950/30">
+          <CardHeader>
+            <CardTitle>📚 Tài liệu GitBook Toàn diện</CardTitle>
+            <CardDescription>Đọc chi tiết về tất cả các phần của HITS Framework</CardDescription>
+          </CardHeader>
+          <CardContent>
+            <p className="text-slate-700 dark:text-slate-300 mb-4">
+              Để đọc chi tiết về tất cả các phần của HITS Framework, bao gồm Backtesting, Optimization, Trading Psychology, và System Requirements, vui lòng truy cập GitBook Documentation.
+            </p>
+            <button onClick={() => window.location.href = '/gitbook-documentation'} className="w-full px-4 py-2 bg-gradient-to-r from-purple-600 to-pink-600 text-white rounded-lg font-semibold hover:from-purple-700 hover:to-pink-700 transition-all">
+              📚 Xem GitBook Documentation
+            </button>
           </CardContent>
         </Card>
       </main>

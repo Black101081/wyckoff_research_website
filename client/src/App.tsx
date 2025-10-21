@@ -10,6 +10,7 @@ import HITSCalculator from "./pages/HITSCalculator";
 import HITSOverview from "./pages/HITSOverview";
 import SystemRequirements from "./pages/SystemRequirements";
 import GitBookDocumentation from "./pages/GitBookDocumentation";
+import KnowledgeSkillsDetails from "./pages/KnowledgeSkillsDetails";
 
 function Router() {
   return (
@@ -20,6 +21,7 @@ function Router() {
       <Route path={"/hits-calculator"} component={HITSCalculator} />
       <Route path={"/system-requirements"} component={SystemRequirements} />
       <Route path={"/gitbook-documentation"} component={GitBookDocumentation} />
+      <Route path={"/knowledge-skills-details"} component={KnowledgeSkillsDetails} />
       <Route path={"/404"} component={NotFound} />
       {/* Final fallback route */}
       <Route component={NotFound} />
