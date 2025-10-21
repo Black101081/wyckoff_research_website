@@ -15,6 +15,7 @@ import GitBookDocumentation from "./pages/GitBookDocumentation";
 import KnowledgeSkillsDetails from "./pages/KnowledgeSkillsDetails";
 
 function Router() {
+  // make sure to consider if you need authentication for certain routes
   return (
     <Switch>
       {/* Home */}
