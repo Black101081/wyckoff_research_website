@@ -558,6 +558,47 @@ export default function Home() {
           </Tabs>
         </section>
 
+        {/* HITS Framework Section */}
+        <section className="mb-12">
+          <Card className="border-slate-200 dark:border-slate-800 bg-gradient-to-br from-purple-50 to-blue-50 dark:from-purple-950/30 dark:to-blue-950/30 border-purple-200 dark:border-purple-800">
+            <CardHeader>
+              <CardTitle className="text-2xl">🎯 HARMONIC INTEGRATED TRADING SYSTEM (HITS)</CardTitle>
+              <CardDescription>Phương pháp Trading Tổng hợp Hoàn chỉnh</CardDescription>
+            </CardHeader>
+            <CardContent className="space-y-4">
+              <p className="text-slate-700 dark:text-slate-300">
+                HITS là phương pháp trading tổng hợp kết hợp thế mạnh của Wyckoff, Dow, Gann, Elliott Wave, và Merrill. Hệ thống này cung cấp một cách tiếp cận toàn diện với xác nhận đa chiều, quản lý rủi ro chặt chẽ, và khả năng thích ứng cao.
+              </p>
+              <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
+                <Link href="/hits-overview">
+                  <a className="block">
+                    <Card className="border-slate-200 dark:border-slate-800 hover:shadow-lg transition-shadow cursor-pointer">
+                      <CardHeader className="pb-3">
+                        <CardTitle className="text-base">📖 Tổng quan HITS</CardTitle>
+                      </CardHeader>
+                      <CardContent className="text-sm text-slate-600 dark:text-slate-400">
+                        <p>Khám phá cấu trúc, quy trình, và phân tích thị trường của HITS</p>
+                      </CardContent>
+                    </Card>
+                  </a>
+                </Link>
+                <Link href="/hits-calculator">
+                  <a className="block">
+                    <Card className="border-slate-200 dark:border-slate-800 hover:shadow-lg transition-shadow cursor-pointer">
+                      <CardHeader className="pb-3">
+                        <CardTitle className="text-base">🧮 HITS Calculator</CardTitle>
+                      </CardHeader>
+                      <CardContent className="text-sm text-slate-600 dark:text-slate-400">
+                        <p>Công cụ tương tác để tính Signal Score và phân tích giao dịch</p>
+                      </CardContent>
+                    </Card>
+                  </a>
+                </Link>
+              </div>
+            </CardContent>
+          </Card>
+        </section>
+
         {/* Download Section */}
         <section className="mb-12">
           <Card className="border-slate-200 dark:border-slate-800 bg-gradient-to-br from-slate-50 to-slate-100 dark:from-slate-900 dark:to-slate-800">

@@ -6,12 +6,16 @@ import ErrorBoundary from "./components/ErrorBoundary";
 import { ThemeProvider } from "./contexts/ThemeContext";
 import Home from "./pages/Home";
 import Phase2Framework from "./pages/Phase2Framework";
+import HITSCalculator from "./pages/HITSCalculator";
+import HITSOverview from "./pages/HITSOverview";
 
 function Router() {
   return (
     <Switch>
       <Route path={"/"} component={Home} />
       <Route path={"/phase-2-framework"} component={Phase2Framework} />
+      <Route path={"/hits-overview"} component={HITSOverview} />
+      <Route path={"/hits-calculator"} component={HITSCalculator} />
       <Route path={"/404"} component={NotFound} />
       {/* Final fallback route */}
       <Route component={NotFound} />
