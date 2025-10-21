@@ -258,15 +258,9 @@ export default function Home() {
                       <CardDescription>Kết hợp thế mạnh của 5 phương pháp thành một hệ thống giao dịch</CardDescription>
                     </div>
                     <div className="flex gap-2">
-                      <Link href="/phase-2-framework">
-                        <span className="px-4 py-2 bg-blue-500 text-white rounded hover:bg-blue-600 text-sm font-medium cursor-pointer">Phase 2 →</span>
-                      </Link>
-                      <Link href="/phase-3-market-analysis">
-                        <span className="px-4 py-2 bg-green-500 text-white rounded hover:bg-green-600 text-sm font-medium cursor-pointer">Phase 3 →</span>
-                      </Link>
-                      <Link href="/phase-4-backtesting">
-                        <span className="px-4 py-2 bg-purple-500 text-white rounded hover:bg-purple-600 text-sm font-medium cursor-pointer">Phase 4 →</span>
-                      </Link>
+                      <a href="/phase-2-framework" className="px-4 py-2 bg-blue-500 text-white rounded hover:bg-blue-600 text-sm font-medium cursor-pointer">Phase 2 →</a>
+                      <a href="/phase-3-market-analysis" className="px-4 py-2 bg-green-500 text-white rounded hover:bg-green-600 text-sm font-medium cursor-pointer">Phase 3 →</a>
+                      <a href="/phase-4-backtesting" className="px-4 py-2 bg-purple-500 text-white rounded hover:bg-purple-600 text-sm font-medium cursor-pointer">Phase 4 →</a>
                     </div>
                   </div>
                 </CardHeader>
@@ -579,17 +573,17 @@ export default function Home() {
                 HITS là phương pháp trading tổng hợp kết hợp thế mạnh của Wyckoff, Dow, Gann, Elliott Wave, và Merrill. Hệ thống này cung cấp một cách tiếp cận toàn diện với xác nhận đa chiều, quản lý rủi ro chặt chẽ, và khả năng thích ứng cao.
               </p>
               <div className="grid grid-cols-1 md:grid-cols-3 gap-4">
-                <Link href="/hits-overview">
+                <a href="/hits-overview">
                   <Card className="border-slate-200 dark:border-slate-800 hover:shadow-lg transition-shadow cursor-pointer">
                     <CardHeader className="pb-3">
-                      <CardTitle className="text-base">📖 Tổng quan HITS</CardTitle>
+                      <CardTitle className="text-base">📊 HITS Overview</CardTitle>
                     </CardHeader>
                     <CardContent className="text-sm text-slate-600 dark:text-slate-400">
                       <p>Khám phá cấu trúc, quy trình, và phân tích thị trường của HITS</p>
                     </CardContent>
                   </Card>
-                </Link>
-                <Link href="/hits-calculator">
+                </a>
+                <a href="/hits-calculator">
                   <Card className="border-slate-200 dark:border-slate-800 hover:shadow-lg transition-shadow cursor-pointer">
                     <CardHeader className="pb-3">
                       <CardTitle className="text-base">🧮 HITS Calculator</CardTitle>
@@ -598,8 +592,8 @@ export default function Home() {
                       <p>Công cụ tương tác để tính Signal Score và phân tích giao dịch</p>
                     </CardContent>
                   </Card>
-                </Link>
-                <Link href="/system-requirements">
+                </a>
+                <a href="/system-requirements">
                   <Card className="border-slate-200 dark:border-slate-800 hover:shadow-lg transition-shadow cursor-pointer">
                     <CardHeader className="pb-3">
                       <CardTitle className="text-base">📋 Yêu cầu Hệ thống</CardTitle>
@@ -608,7 +602,7 @@ export default function Home() {
                       <p>Checklist chi tiết & tình trạng hoàn thành (31%)</p>
                     </CardContent>
                   </Card>
-                </Link>
+                </a>
               </div>
             </CardContent>
           </Card>
@@ -627,11 +621,11 @@ export default function Home() {
               <p className="text-slate-700 dark:text-slate-300">
                 Tài liệu GitBook toàn diện bao gồm tất cả kiến thức về HITS Framework, từ giới thiệu, 5 phương pháp trading, framework lý thuyết tổng hợp, phân tích thị trường, đến triển khai và backtesting.
               </p>
-              <Link href="/gitbook-documentation">
+              <a href="/gitbook-documentation" className="w-full block">
                 <button className="w-full px-4 py-2 bg-gradient-to-r from-purple-600 to-pink-600 text-white rounded-lg font-semibold hover:from-purple-700 hover:to-pink-700 transition-all cursor-pointer">
-                  📚 Xem GitBook Documentation
+                  📚 Xém GitBook Documentation
                 </button>
-              </Link>
+              </a>
             </CardContent>
           </Card>
         </section>
