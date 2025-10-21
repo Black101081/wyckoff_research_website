@@ -4,6 +4,7 @@ import { Tabs, TabsContent, TabsList, TabsTrigger } from "@/components/ui/tabs";
 import { Progress } from "@/components/ui/progress";
 import { CheckCircle2, Circle, AlertCircle } from "lucide-react";
 import { useState } from "react";
+import { Link } from "wouter";
 
 export default function Home() {
   const [expandedSections, setExpandedSections] = useState<Record<string, boolean>>({});
@@ -250,8 +251,15 @@ export default function Home() {
             <TabsContent value="phase2" className="space-y-6 mt-6">
               <Card className="border-slate-200 dark:border-slate-800">
                 <CardHeader>
-                  <CardTitle className="text-2xl">Phase 2: Framework Lý thuyết Tổng hợp</CardTitle>
-                  <CardDescription>Kết hợp thế mạnh của 5 phương pháp thành một hệ thống giao dịch</CardDescription>
+                  <div className="flex items-center justify-between">
+                    <div>
+                      <CardTitle className="text-2xl">Phase 2: Framework Lý thuyết Tổng hợp</CardTitle>
+                      <CardDescription>Kết hợp thế mạnh của 5 phương pháp thành một hệ thống giao dịch</CardDescription>
+                    </div>
+                    <Link href="/phase-2-framework">
+                      <a className="px-4 py-2 bg-blue-500 text-white rounded hover:bg-blue-600 text-sm font-medium">Xem Chi tiết →</a>
+                    </Link>
+                  </div>
                 </CardHeader>
                 <CardContent className="space-y-6">
                   <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
