@@ -4,7 +4,10 @@ import NotFound from "@/pages/NotFound";
 import { Route, Switch } from "wouter";
 import ErrorBoundary from "./components/ErrorBoundary";
 import { ThemeProvider } from "./contexts/ThemeContext";
-import Home from "./pages/Home";
+import NewHome from "./pages/NewHome";
+import Documentation from "./pages/Documentation";
+import Tasks from "./pages/Tasks";
+import HITSProduct from "./pages/HITSProduct";
 import Phase2Framework from "./pages/Phase2Framework";
 import Phase3MarketAnalysis from "./pages/Phase3MarketAnalysis";
 import Phase4Backtesting from "./pages/Phase4Backtesting";
@@ -19,10 +22,12 @@ function Router() {
   return (
     <Switch>
       {/* Home */}
-      <Route path={""} component={Home} />
-      
+      <Route path={"/"} component={NewHome} />
+      <Route path={"/documentation"} component={Documentation} />
+      <Route path={"/tasks"} component={Tasks} />
+      <Route path={"/hits"} component={HITSProduct} />     
       {/* Learning Paths */}
-      <Route path={"/learning/phase-1"} component={Home} />
+      <Route path={"/learning/phase-1"} component={NewHome} />
       <Route path={"/learning/phase-2"} component={Phase2Framework} />
       <Route path={"/learning/phase-3"} component={Phase3MarketAnalysis} />
       <Route path={"/learning/knowledge-skills"} component={KnowledgeSkillsDetails} />
