@@ -1,20 +1,21 @@
 import { useState } from 'react';
-import { Menu, X, BookOpen, CheckSquare, Target, Home } from 'lucide-react';
+import { Menu, X, BookOpen, CheckSquare, Target, Home, Calculator } from 'lucide-react';
 import { Link } from 'wouter';
 
 interface MainLayoutProps {
   children: React.ReactNode;
-  currentSection?: 'home' | 'documentation' | 'tasks' | 'hits';
+  currentSection?: 'home' | 'documentation' | 'tasks' | 'hits' | 'calculator';
 }
 
 export default function MainLayout({ children, currentSection = 'home' }: MainLayoutProps) {
   const [sidebarOpen, setSidebarOpen] = useState(true);
 
   const navItems = [
-    { id: 'home', label: 'Home', icon: Home, href: '/' },
-    { id: 'documentation', label: 'Documentation', icon: BookOpen, href: '/documentation' },
-    { id: 'tasks', label: 'Tasks', icon: CheckSquare, href: '/tasks' },
-    { id: 'hits', label: 'HITS', icon: Target, href: '/hits' },
+    { id: 'home', label: 'Trang chủ', icon: Home, href: '/' },
+    { id: 'documentation', label: 'Tài liệu', icon: BookOpen, href: '/documentation' },
+    { id: 'tasks', label: 'Công việc', icon: CheckSquare, href: '/tasks' },
+    { id: 'hits', label: 'Sản phẩm HITS', icon: Target, href: '/hits' },
+    { id: 'calculator', label: 'Máy tính HITS', icon: Calculator, href: '/hits-calculator' },
   ];
 
   return (
@@ -73,10 +74,10 @@ export default function MainLayout({ children, currentSection = 'home' }: MainLa
         {/* Header */}
         <header className="bg-white dark:bg-slate-900 border-b border-slate-200 dark:border-slate-800 px-6 py-4">
           <h1 className="text-2xl font-bold text-slate-900 dark:text-white">
-            Trading Methods Research & HITS Framework
+            Nghiên cứu Phương pháp Giao dịch & Khung HITS
           </h1>
           <p className="text-sm text-slate-600 dark:text-slate-400 mt-1">
-            Comprehensive study of trading methods and integrated system development
+            Nghiên cứu toàn diện các phương pháp giao dịch và phát triển hệ thống tích hợp
           </p>
         </header>
 

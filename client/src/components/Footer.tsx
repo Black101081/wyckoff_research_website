@@ -14,15 +14,15 @@ export default function Footer() {
     {
       section: "Công cụ (Tools)",
       links: [
-        { name: "HITS Calculator", path: "/tools/calculator" },
-        { name: "HITS Overview", path: "/tools/overview" },
+        { name: "Máy tính HITS", path: "/tools/calculator" },
+        { name: "Tổng quan HITS", path: "/tools/overview" },
       ]
     },
     {
       section: "Tài liệu (Resources)",
       links: [
-        { name: "GitBook Documentation", path: "/resources/gitbook" },
-        { name: "System Checklist", path: "/resources/checklist" },
+        { name: "Tài liệu GitBook", path: "/resources/gitbook" },
+        { name: "Danh sách kiểm tra Hệ thống", path: "/resources/checklist" },
       ]
     }
   ];
@@ -69,14 +69,14 @@ export default function Footer() {
             </div>
             <div className="text-center">
               <p className="text-2xl font-bold text-orange-600 dark:text-orange-400">97</p>
-              <p className="text-sm text-slate-600 dark:text-slate-400">Checklist items</p>
+              <p className="text-sm text-slate-600 dark:text-slate-400">Mục kiểm tra</p>
             </div>
           </div>
         </div>
 
         {/* Footer Info */}
         <div className="text-center text-sm text-slate-600 dark:text-slate-400">
-          <p>© 2024 Trading Methods Research & HITS Framework. All rights reserved.</p>
+          <p>© 2024 Nghiên cứu Phương pháp Giao dịch & Khung HITS. Bảo lưu mọi quyền.</p>
           <p className="mt-2">Phiên bản: 2.0 | Cập nhật: 2024-10-21</p>
         </div>
       </div>

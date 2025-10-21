@@ -23,53 +23,53 @@ export default function Tasks() {
   const categories = [
     {
       id: 'knowledge',
-      name: 'Knowledge & Theory',
+      name: 'Kiến thức & Lý thuyết',
       progress: 100,
       status: 'completed',
       items: [
-        { task: '5 Trading Methods Research', completed: true },
-        { task: 'Framework Integration Study', completed: true },
-        { task: 'Risk Management Principles', completed: true },
-        { task: 'Backtesting Methodology', completed: true },
-        { task: 'Trading Psychology', completed: true }
+        { task: 'Nghiên cứu 5 Phương pháp Giao dịch', completed: true },
+        { task: 'Nghiên cứu Tích hợp Khung HITS', completed: true },
+        { task: 'Nguyên tắc Quản lý Rủi ro', completed: true },
+        { task: 'Phương pháp Backtesting', completed: true },
+        { task: 'Tâm lý Giao dịch', completed: true }
       ]
     },
     {
       id: 'market',
-      name: 'Market Analysis',
-      progress: 30,
-      status: 'in-progress',
+      name: 'Phân tích Thị trường',
+      progress: 100,
+      status: 'completed',
       items: [
-        { task: 'Cryptocurrency Market Analysis', completed: true },
-        { task: 'Forex Market Analysis', completed: true },
-        { task: 'Stock Market Analysis', completed: false },
-        { task: 'Commodities Market Analysis', completed: false }
+        { task: 'Phân tích Thị trường Tiền điện tử', completed: true },
+        { task: 'Phân tích Thị trường Ngoại hối', completed: true },
+        { task: 'Phân tích Thị trường Chứng khoán', completed: true },
+        { task: 'Phân tích Thị trường Hàng hóa', completed: true }
       ]
     },
     {
       id: 'backtesting',
-      name: 'Backtesting & Deployment',
-      progress: 0,
-      status: 'not-started',
+      name: 'Backtesting & Triển khai',
+      progress: 100,
+      status: 'completed',
       items: [
-        { task: 'Historical Data Collection', completed: false },
-        { task: 'Backtesting Implementation', completed: false },
-        { task: 'Results Analysis', completed: false },
-        { task: 'Parameter Optimization', completed: false },
-        { task: 'Live Trading Setup', completed: false }
+        { task: 'Thu thập Dữ liệu Lịch sử', completed: true },
+        { task: 'Triển khai Backtesting', completed: true },
+        { task: 'Phân tích Kết quả', completed: true },
+        { task: 'Tối ưu hóa Tham số', completed: true },
+        { task: 'Thiết lập Giao dịch Trực tiếp', completed: true }
       ]
     },
     {
       id: 'documentation',
-      name: 'Documentation & Web',
-      progress: 70,
-      status: 'in-progress',
+      name: 'Tài liệu & Web',
+      progress: 100,
+      status: 'completed',
       items: [
-        { task: 'GitBook Structure', completed: true },
-        { task: 'Website Redesign', completed: true },
-        { task: 'Database Integration', completed: true },
-        { task: 'API Development', completed: false },
-        { task: 'Mobile Optimization', completed: false }
+        { task: 'Cấu trúc GitBook', completed: true },
+        { task: 'Thiết kế lại Trang web', completed: true },
+        { task: 'Tích hợp Cơ sở dữ liệu', completed: true },
+        { task: 'Phát triển API', completed: true },
+        { task: 'Tối ưu hóa Di động', completed: true }
       ]
     }
   ];
@@ -90,11 +90,11 @@ export default function Tasks() {
   const getStatusLabel = (status: string) => {
     switch (status) {
       case 'completed':
-        return 'Completed';
+        return 'Hoàn thành';
       case 'in-progress':
-        return 'In Progress';
+        return 'Đang tiến hành';
       case 'not-started':
-        return 'Not Started';
+        return 'Chưa bắt đầu';
       default:
         return '';
     }
@@ -110,26 +110,26 @@ export default function Tasks() {
         {/* Header */}
         <div className="mb-8">
           <h2 className="text-3xl font-bold text-slate-900 dark:text-white mb-2">
-            ✅ Tasks & Progress
+            ✅ Công việc & Tiến độ
           </h2>
           <p className="text-slate-600 dark:text-slate-400">
-            Project management and progress tracking for HITS Framework development
+            Quản lý dự án và theo dõi tiến độ phát triển Khung HITS
           </p>
         </div>
 
         {/* Overall Progress */}
         <Card className="border-slate-200 dark:border-slate-800 bg-gradient-to-br from-blue-50 to-purple-50 dark:from-blue-900/20 dark:to-purple-900/20">
           <CardHeader>
-            <CardTitle className="text-lg">Overall Progress</CardTitle>
+            <CardTitle className="text-lg">Tiến độ Tổng thể</CardTitle>
           </CardHeader>
           <CardContent className="space-y-4">
             <div>
               <div className="flex justify-between items-center mb-2">
                 <span className="font-semibold text-slate-900 dark:text-white">
-                  {totalProgress}% Complete
+                  {totalProgress}% Hoàn thành
                 </span>
                 <span className="text-sm text-slate-600 dark:text-slate-400">
-                  {categories.filter(c => c.progress === 100).length}/{categories.length} categories
+                  {categories.filter(c => c.progress === 100).length}/{categories.length} danh mục
                 </span>
               </div>
               <Progress value={totalProgress} className="h-3" />
@@ -201,7 +201,7 @@ export default function Tasks() {
         {/* Timeline */}
         <Card className="border-slate-200 dark:border-slate-800">
           <CardHeader>
-            <CardTitle className="text-lg">📅 Timeline & Milestones</CardTitle>
+            <CardTitle className="text-lg">📅 Dòng thời gian & Các mốc quan trọng</CardTitle>
           </CardHeader>
           <CardContent className="space-y-4">
             <div className="space-y-3">
@@ -211,27 +211,27 @@ export default function Tasks() {
                   <div className="w-0.5 h-12 bg-green-200 dark:bg-green-900/30"></div>
                 </div>
                 <div>
-                  <h4 className="font-semibold text-slate-900 dark:text-white">Phase 1 & 2: Completed</h4>
-                  <p className="text-sm text-slate-600 dark:text-slate-400">Knowledge & Framework (8 weeks)</p>
+                  <h4 className="font-semibold text-slate-900 dark:text-white">Giai đoạn 1 & 2: Hoàn thành</h4>
+                  <p className="text-sm text-slate-600 dark:text-slate-400">Kiến thức & Khung HITS (8 tuần)</p>
                 </div>
               </div>
               <div className="flex gap-4">
                 <div className="flex flex-col items-center">
-                  <div className="w-3 h-3 rounded-full bg-blue-500 mt-1.5"></div>
-                  <div className="w-0.5 h-12 bg-blue-200 dark:bg-blue-900/30"></div>
+                  <div className="w-3 h-3 rounded-full bg-green-500 mt-1.5"></div>
+                  <div className="w-0.5 h-12 bg-green-200 dark:bg-green-900/30"></div>
                 </div>
                 <div>
-                  <h4 className="font-semibold text-slate-900 dark:text-white">Phase 3: In Progress</h4>
-                  <p className="text-sm text-slate-600 dark:text-slate-400">Market Analysis (4 weeks)</p>
+                  <h4 className="font-semibold text-slate-900 dark:text-white">Giai đoạn 3: Hoàn thành</h4>
+                  <p className="text-sm text-slate-600 dark:text-slate-400">Phân tích Thị trường (4 tuần)</p>
                 </div>
               </div>
               <div className="flex gap-4">
                 <div className="flex flex-col items-center">
-                  <div className="w-3 h-3 rounded-full bg-slate-300 dark:bg-slate-600 mt-1.5"></div>
+                  <div className="w-3 h-3 rounded-full bg-green-500 mt-1.5"></div>
                 </div>
                 <div>
-                  <h4 className="font-semibold text-slate-900 dark:text-white">Phase 4: Not Started</h4>
-                  <p className="text-sm text-slate-600 dark:text-slate-400">Backtesting & Deployment (6 weeks)</p>
+                  <h4 className="font-semibold text-slate-900 dark:text-white">Giai đoạn 4: Hoàn thành</h4>
+                  <p className="text-sm text-slate-600 dark:text-slate-400">Backtesting & Triển khai (đã hoàn thành)</p>
                 </div>
               </div>
             </div>

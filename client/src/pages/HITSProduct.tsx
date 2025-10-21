@@ -11,38 +11,38 @@ export default function HITSProduct() {
         {/* Header */}
         <div className="mb-8">
           <h2 className="text-3xl font-bold text-slate-900 dark:text-white mb-2">
-            🎯 HITS Framework
+            🎯 Khung HITS
           </h2>
           <p className="text-slate-600 dark:text-slate-400">
-            Harmonic Integrated Trading System - The final product of our research
+            Hệ thống Giao dịch Tích hợp Hài hòa - Sản phẩm cuối cùng của nghiên cứu của chúng tôi
           </p>
         </div>
 
         {/* Overview */}
         <Card className="border-slate-200 dark:border-slate-800 bg-gradient-to-br from-blue-50 to-purple-50 dark:from-blue-900/20 dark:to-purple-900/20">
           <CardHeader>
-            <CardTitle className="text-2xl">What is HITS?</CardTitle>
+            <CardTitle className="text-2xl">HITS là gì?</CardTitle>
           </CardHeader>
           <CardContent className="space-y-4">
             <p className="text-slate-700 dark:text-slate-300">
-              HITS (Harmonic Integrated Trading System) is a comprehensive trading framework that combines the strengths of five classical trading methods: Wyckoff, Dow, Gann, Elliott Wave, and Merrill. It provides a scientific, multi-dimensional approach to market analysis with strict risk management.
+              HITS (Harmonic Integrated Trading System) là một khung giao dịch toàn diện kết hợp sức mạnh của năm phương pháp giao dịch cổ điển: Wyckoff, Dow, Gann, Sóng Elliott và Merrill. Nó cung cấp một cách tiếp cận khoa học, đa chiều để phân tích thị trường với quản lý rủi ro chặt chẽ.
             </p>
             <div className="grid grid-cols-1 md:grid-cols-4 gap-4 pt-4">
               <div className="text-center p-4 bg-white dark:bg-slate-900/50 rounded-lg">
                 <div className="text-3xl font-bold text-blue-600 dark:text-blue-400">5</div>
-                <div className="text-sm text-slate-600 dark:text-slate-400 mt-1">Trading Methods</div>
+                <div className="text-sm text-slate-600 dark:text-slate-400 mt-1">Phương pháp Giao dịch</div>
               </div>
               <div className="text-center p-4 bg-white dark:bg-slate-900/50 rounded-lg">
                 <div className="text-3xl font-bold text-purple-600 dark:text-purple-400">4</div>
-                <div className="text-sm text-slate-600 dark:text-slate-400 mt-1">Market Types</div>
+                <div className="text-sm text-slate-600 dark:text-slate-400 mt-1">Loại Thị trường</div>
               </div>
               <div className="text-center p-4 bg-white dark:bg-slate-900/50 rounded-lg">
                 <div className="text-3xl font-bold text-green-600 dark:text-green-400">10</div>
-                <div className="text-sm text-slate-600 dark:text-slate-400 mt-1">Trading Steps</div>
+                <div className="text-sm text-slate-600 dark:text-slate-400 mt-1">Bước Giao dịch</div>
               </div>
               <div className="text-center p-4 bg-white dark:bg-slate-900/50 rounded-lg">
                 <div className="text-3xl font-bold text-orange-600 dark:text-orange-400">78%</div>
-                <div className="text-sm text-slate-600 dark:text-slate-400 mt-1">Avg Return (BTC)</div>
+                <div className="text-sm text-slate-600 dark:text-slate-400 mt-1">Lợi nhuận TB (BTC)</div>
               </div>
             </div>
           </CardContent>
@@ -54,12 +54,12 @@ export default function HITSProduct() {
             <CardHeader>
               <div className="flex items-center gap-2">
                 <Zap size={24} className="text-yellow-500" />
-                <CardTitle>Signal Score System</CardTitle>
+                <CardTitle>Hệ thống Điểm tín hiệu</CardTitle>
               </div>
             </CardHeader>
             <CardContent className="space-y-3">
               <p className="text-sm text-slate-600 dark:text-slate-400">
-                Proprietary scoring system that combines signals from 5 trading methods
+                Hệ thống tính điểm độc quyền kết hợp tín hiệu từ 5 phương pháp giao dịch
               </p>
               <div className="space-y-2">
                 <div className="flex justify-between text-sm">
@@ -90,29 +90,29 @@ export default function HITSProduct() {
             <CardHeader>
               <div className="flex items-center gap-2">
                 <Target size={24} className="text-red-500" />
-                <CardTitle>Risk Management</CardTitle>
+                <CardTitle>Quản lý Rủi ro</CardTitle>
               </div>
             </CardHeader>
             <CardContent className="space-y-3">
               <p className="text-sm text-slate-600 dark:text-slate-400">
-                Strict risk controls and position sizing based on account risk
+                Kiểm soát rủi ro và quản lý kích thước vị thế chặt chẽ dựa trên rủi ro tài khoản
               </p>
               <ul className="space-y-2 text-sm">
                 <li className="flex items-center gap-2">
                   <span className="w-2 h-2 bg-green-500 rounded-full"></span>
-                  Position Sizing: 1-2% per trade
+                  Kích thước Vị thế: 1-2% mỗi giao dịch
                 </li>
                 <li className="flex items-center gap-2">
                   <span className="w-2 h-2 bg-green-500 rounded-full"></span>
-                  Risk-Reward: Min 1:2 ratio
+                  Tỷ lệ Rủi ro-Lợi nhuận: Tối thiểu 1:2
                 </li>
                 <li className="flex items-center gap-2">
                   <span className="w-2 h-2 bg-green-500 rounded-full"></span>
-                  Max Drawdown: 20% limit
+                  Mức giảm tối đa: Giới hạn 20%
                 </li>
                 <li className="flex items-center gap-2">
                   <span className="w-2 h-2 bg-green-500 rounded-full"></span>
-                  Stop Loss: Always defined
+                  Cắt lỗ: Luôn được xác định
                 </li>
               </ul>
             </CardContent>
@@ -122,29 +122,29 @@ export default function HITSProduct() {
             <CardHeader>
               <div className="flex items-center gap-2">
                 <TrendingUp size={24} className="text-blue-500" />
-                <CardTitle>Market Analysis</CardTitle>
+                <CardTitle>Phân tích Thị trường</CardTitle>
               </div>
             </CardHeader>
             <CardContent className="space-y-3">
               <p className="text-sm text-slate-600 dark:text-slate-400">
-                Optimized for 4 different market types
+                Tối ưu hóa cho 4 loại thị trường khác nhau
               </p>
               <div className="space-y-2">
                 <div className="flex justify-between items-center text-sm">
-                  <span>🪙 Crypto</span>
-                  <Badge className="bg-green-100 text-green-800 dark:bg-green-900 dark:text-green-300">Recommended</Badge>
+                  <span>🪙 Tiền điện tử</span>
+                  <Badge className="bg-green-100 text-green-800 dark:bg-green-900 dark:text-green-300">Khuyến nghị</Badge>
                 </div>
                 <div className="flex justify-between items-center text-sm">
-                  <span>💱 Forex</span>
-                  <Badge className="bg-blue-100 text-blue-800 dark:bg-blue-900 dark:text-blue-300">Good</Badge>
+                  <span>💱 Ngoại hối</span>
+                  <Badge className="bg-blue-100 text-blue-800 dark:bg-blue-900 dark:text-blue-300">Tốt</Badge>
                 </div>
                 <div className="flex justify-between items-center text-sm">
-                  <span>📈 Stocks</span>
-                  <Badge variant="outline">Fair</Badge>
+                  <span>📈 Chứng khoán</span>
+                  <Badge variant="outline">Khá</Badge>
                 </div>
                 <div className="flex justify-between items-center text-sm">
-                  <span>🛢️ Commodities</span>
-                  <Badge variant="outline">Fair</Badge>
+                  <span>🛢️ Hàng hóa</span>
+                  <Badge variant="outline">Khá</Badge>
                 </div>
               </div>
             </CardContent>
@@ -154,12 +154,12 @@ export default function HITSProduct() {
             <CardHeader>
               <div className="flex items-center gap-2">
                 <BarChart3 size={24} className="text-purple-500" />
-                <CardTitle>Backtesting Results</CardTitle>
+                <CardTitle>Kết quả Backtesting</CardTitle>
               </div>
             </CardHeader>
             <CardContent className="space-y-3">
               <p className="text-sm text-slate-600 dark:text-slate-400">
-                Verified results on historical data
+                Kết quả đã được xác minh trên dữ liệu lịch sử
               </p>
               <div className="space-y-2">
                 <div className="flex justify-between text-sm">
@@ -182,21 +182,21 @@ export default function HITSProduct() {
         {/* Tools & Resources */}
         <Card className="border-slate-200 dark:border-slate-800">
           <CardHeader>
-            <CardTitle>🛠️ Tools & Resources</CardTitle>
+                <CardTitle>🛠️ Công cụ & Tài nguyên</CardTitle>
           </CardHeader>
           <CardContent>
             <div className="grid grid-cols-1 md:grid-cols-3 gap-4">
               <a href="/hits-calculator" className="p-4 rounded-lg border border-slate-200 dark:border-slate-700 hover:bg-slate-50 dark:hover:bg-slate-800 transition-colors">
-                <div className="font-semibold text-slate-900 dark:text-white mb-1">🧮 HITS Calculator</div>
-                <p className="text-sm text-slate-600 dark:text-slate-400">Interactive tool to calculate Signal Score</p>
+                <div className="font-semibold text-slate-900 dark:text-white mb-1">🧮 Máy tính HITS</div>
+                <p className="text-sm text-slate-600 dark:text-slate-400">Công cụ tương tác để tính Điểm tín hiệu</p>
               </a>
               <a href="/hits-overview" className="p-4 rounded-lg border border-slate-200 dark:border-slate-700 hover:bg-slate-50 dark:hover:bg-slate-800 transition-colors">
-                <div className="font-semibold text-slate-900 dark:text-white mb-1">📊 HITS Overview</div>
-                <p className="text-sm text-slate-600 dark:text-slate-400">Detailed framework structure and process</p>
+                <div className="font-semibold text-slate-900 dark:text-white mb-1">📊 Tổng quan HITS</div>
+                <p className="text-sm text-slate-600 dark:text-slate-400">Cấu trúc và quy trình khung chi tiết</p>
               </a>
               <a href="/documentation" className="p-4 rounded-lg border border-slate-200 dark:border-slate-700 hover:bg-slate-50 dark:hover:bg-slate-800 transition-colors">
-                <div className="font-semibold text-slate-900 dark:text-white mb-1">📚 Documentation</div>
-                <p className="text-sm text-slate-600 dark:text-slate-400">Complete knowledge base and guides</p>
+                <div className="font-semibold text-slate-900 dark:text-white mb-1">📚 Tài liệu</div>
+                <p className="text-sm text-slate-600 dark:text-slate-400">Cơ sở kiến thức và hướng dẫn đầy đủ</p>
               </a>
             </div>
           </CardContent>
@@ -205,29 +205,29 @@ export default function HITSProduct() {
         {/* Getting Started */}
         <Card className="border-slate-200 dark:border-slate-800 bg-gradient-to-br from-green-50 to-emerald-50 dark:from-green-900/20 dark:to-emerald-900/20">
           <CardHeader>
-            <CardTitle>🚀 Getting Started</CardTitle>
+            <CardTitle>🚀 Bắt đầu</CardTitle>
           </CardHeader>
           <CardContent className="space-y-4">
             <ol className="space-y-3">
               <li className="flex gap-3">
                 <span className="font-bold text-green-600 dark:text-green-400">1.</span>
-                <span className="text-slate-700 dark:text-slate-300">Read the <a href="/documentation" className="text-blue-600 dark:text-blue-400 hover:underline">Documentation</a> to understand the framework</span>
+                <span className="text-slate-700 dark:text-slate-300">Đọc <a href="/documentation" className="text-blue-600 dark:text-blue-400 hover:underline">Tài liệu</a> để hiểu khung HITS</span>
               </li>
               <li className="flex gap-3">
                 <span className="font-bold text-green-600 dark:text-green-400">2.</span>
-                <span className="text-slate-700 dark:text-slate-300">Study the <a href="/knowledge-skills-details" className="text-blue-600 dark:text-blue-400 hover:underline">Knowledge & Skills</a> section</span>
+                <span className="text-slate-700 dark:text-slate-300">Nghiên cứu phần <a href="/knowledge-skills-details" className="text-blue-600 dark:text-blue-400 hover:underline">Kiến thức & Kỹ năng</a></span>
               </li>
               <li className="flex gap-3">
                 <span className="font-bold text-green-600 dark:text-green-400">3.</span>
-                <span className="text-slate-700 dark:text-slate-300">Practice with the <a href="/hits-calculator" className="text-blue-600 dark:text-blue-400 hover:underline">HITS Calculator</a></span>
+                <span className="text-slate-700 dark:text-slate-300">Thực hành với <a href="/hits-calculator" className="text-blue-600 dark:text-blue-400 hover:underline">Máy tính HITS</a></span>
               </li>
               <li className="flex gap-3">
                 <span className="font-bold text-green-600 dark:text-green-400">4.</span>
-                <span className="text-slate-700 dark:text-slate-300">Review <a href="/phase-4-backtesting" className="text-blue-600 dark:text-blue-400 hover:underline">Backtesting Results</a> for validation</span>
+                <span className="text-slate-700 dark:text-slate-300">Xem xét <a href="/phase-4-backtesting" className="text-blue-600 dark:text-blue-400 hover:underline">Kết quả Backtesting</a> để xác thực</span>
               </li>
               <li className="flex gap-3">
                 <span className="font-bold text-green-600 dark:text-green-400">5.</span>
-                <span className="text-slate-700 dark:text-slate-300">Start trading with proper risk management</span>
+                <span className="text-slate-700 dark:text-slate-300">Bắt đầu giao dịch với quản lý rủi ro phù hợp</span>
               </li>
             </ol>
           </CardContent>

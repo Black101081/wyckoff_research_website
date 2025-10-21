@@ -20,7 +20,7 @@ export default function Home() {
   const phases = [
     {
       id: 1,
-      name: "Phase 1: Nghiên cứu Năm Phương pháp",
+      name: "Giai đoạn 1: Nghiên cứu Năm Phương pháp",
       status: "completed",
       progress: 100,
       description: "Tìm hiểu chi tiết về Wyckoff, Dow, Gann, Elliott và Merrill",
@@ -34,7 +34,7 @@ export default function Home() {
     },
     {
       id: 2,
-      name: "Phase 2: Framework Lý thuyết Tổng hợp",
+      name: "Giai đoạn 2: Framework Lý thuyết Tổng hợp",
       status: "completed",
       progress: 100,
       description: "Xây dựng phương pháp kết hợp các thế mạnh của 5 phương pháp",
@@ -48,7 +48,7 @@ export default function Home() {
     },
     {
       id: 3,
-      name: "Phase 3: Phân tích Thị trường Phù hợp",
+      name: "Giai đoạn 3: Phân tích Thị trường Phù hợp",
       status: "in-progress",
       progress: 30,
       description: "Xác định thị trường tốt nhất để triển khai phương pháp",
@@ -62,7 +62,7 @@ export default function Home() {
     },
     {
       id: 4,
-      name: "Phase 4: Triển khai & Backtesting",
+      name: "Giai đoạn 4: Triển khai & Backtesting",
       status: "pending",
       progress: 0,
       description: "Kiểm tra phương pháp trên dữ liệu lịch sử và triển khai thực tế",
@@ -105,10 +105,10 @@ export default function Home() {
         <div className="container mx-auto px-4 py-6">
           <div className="flex items-center justify-between">
             <div>
-              <h1 className="text-3xl font-bold text-slate-900 dark:text-white">Trading Methods Research</h1>
+              <h1 className="text-3xl font-bold text-slate-900 dark:text-white">Nghiên cứu Phương pháp Giao dịch</h1>
               <p className="text-slate-600 dark:text-slate-400">Phương pháp Tổng hợp: Wyckoff + Dow + Gann + Elliott + Merrill</p>
             </div>
-            <Badge variant="secondary" className="text-sm">v5.0 - Database Ready</Badge>
+            <Badge variant="secondary" className="text-sm">v5.0 - Sẵn sàng Dữ liệu</Badge>
           </div>
         </div>
       </header>
@@ -159,17 +159,17 @@ export default function Home() {
         <section className="mb-12">
           <Tabs defaultValue="phase1" className="w-full">
             <TabsList className="grid w-full grid-cols-4">
-              <TabsTrigger value="phase1">Phase 1</TabsTrigger>
-              <TabsTrigger value="phase2">Phase 2</TabsTrigger>
-              <TabsTrigger value="phase3">Phase 3</TabsTrigger>
-              <TabsTrigger value="phase4">Phase 4</TabsTrigger>
+              <TabsTrigger value="phase1">Giai đoạn 1</TabsTrigger>
+              <TabsTrigger value="phase2">Giai đoạn 2</TabsTrigger>
+              <TabsTrigger value="phase3">Giai đoạn 3</TabsTrigger>
+              <TabsTrigger value="phase4">Giai đoạn 4</TabsTrigger>
             </TabsList>
 
-            {/* Phase 1: Five Trading Methods */}
+            {/* Giai đoạn 1: Five Trading Methods */}
             <TabsContent value="phase1" className="space-y-6 mt-6">
               <Card className="border-slate-200 dark:border-slate-800">
                 <CardHeader>
-                  <CardTitle className="text-2xl">Phase 1: Năm Phương pháp Trading Hàng đầu</CardTitle>
+                  <CardTitle className="text-2xl">Giai đoạn 1: Năm Phương pháp Trading Hàng đầu</CardTitle>
                   <CardDescription>Nghiên cứu chi tiết về Wyckoff, Dow, Gann, Elliott và Merrill</CardDescription>
                 </CardHeader>
                 <CardContent className="space-y-6">
@@ -248,19 +248,19 @@ export default function Home() {
               </Card>
             </TabsContent>
 
-            {/* Phase 2: Integrated Framework */}
+            {/* Giai đoạn 2: Integrated Framework */}
             <TabsContent value="phase2" className="space-y-6 mt-6">
               <Card className="border-slate-200 dark:border-slate-800">
                 <CardHeader>
                   <div className="flex items-center justify-between">
                     <div>
-                      <CardTitle className="text-2xl">Phase 2: Framework Lý thuyết Tổng hợp</CardTitle>
+                      <CardTitle className="text-2xl">Giai đoạn 2: Framework Lý thuyết Tổng hợp</CardTitle>
                       <CardDescription>Kết hợp thế mạnh của 5 phương pháp thành một hệ thống giao dịch</CardDescription>
                     </div>
                     <div className="flex gap-2">
-                      <a href="/phase-2-framework" className="px-4 py-2 bg-blue-500 text-white rounded hover:bg-blue-600 text-sm font-medium cursor-pointer">Phase 2 →</a>
-                      <a href="/phase-3-market-analysis" className="px-4 py-2 bg-green-500 text-white rounded hover:bg-green-600 text-sm font-medium cursor-pointer">Phase 3 →</a>
-                      <a href="/phase-4-backtesting" className="px-4 py-2 bg-purple-500 text-white rounded hover:bg-purple-600 text-sm font-medium cursor-pointer">Phase 4 →</a>
+                      <a href="/phase-2-framework" className="px-4 py-2 bg-blue-500 text-white rounded hover:bg-blue-600 text-sm font-medium cursor-pointer">Giai đoạn 2 →</a>
+                      <a href="/phase-3-market-analysis" className="px-4 py-2 bg-green-500 text-white rounded hover:bg-green-600 text-sm font-medium cursor-pointer">Giai đoạn 3 →</a>
+                      <a href="/phase-4-backtesting" className="px-4 py-2 bg-purple-500 text-white rounded hover:bg-purple-600 text-sm font-medium cursor-pointer">Giai đoạn 4 →</a>
                     </div>
                   </div>
                 </CardHeader>
@@ -378,11 +378,11 @@ export default function Home() {
               </Card>
             </TabsContent>
 
-            {/* Phase 3: Market Analysis */}
+            {/* Giai đoạn 3: Market Analysis */}
             <TabsContent value="phase3" className="space-y-6 mt-6">
               <Card className="border-slate-200 dark:border-slate-800">
                 <CardHeader>
-                  <CardTitle className="text-2xl">Phase 3: Phân tích Thị trường Phù hợp</CardTitle>
+                  <CardTitle className="text-2xl">Giai đoạn 3: Phân tích Thị trường Phù hợp</CardTitle>
                   <CardDescription>Xác định thị trường tốt nhất để triển khai phương pháp</CardDescription>
                 </CardHeader>
                 <CardContent className="space-y-6">
@@ -511,11 +511,11 @@ export default function Home() {
               </Card>
             </TabsContent>
 
-            {/* Phase 4: Implementation & Backtesting */}
+            {/* Giai đoạn 4: Implementation & Backtesting */}
             <TabsContent value="phase4" className="space-y-6 mt-6">
               <Card className="border-slate-200 dark:border-slate-800">
                 <CardHeader>
-                  <CardTitle className="text-2xl">Phase 4: Triển khai & Backtesting</CardTitle>
+                  <CardTitle className="text-2xl">Giai đoạn 4: Triển khai & Backtesting</CardTitle>
                   <CardDescription>Kiểm tra phương pháp trên dữ liệu lịch sử và triển khai thực tế</CardDescription>
                 </CardHeader>
                 <CardContent className="space-y-6">
@@ -552,7 +552,7 @@ export default function Home() {
                       <CardTitle className="text-base">📝 Lưu ý</CardTitle>
                     </CardHeader>
                     <CardContent className="text-sm text-slate-600 dark:text-slate-400">
-                      <p>Phase 4 sẽ bắt đầu sau khi Phase 3 hoàn thành. Chúng ta sẽ xây dựng hệ thống backtesting chi tiết để kiểm tra phương pháp trên dữ liệu lịch sử thực tế.</p>
+                      <p>Giai đoạn 4 sẽ bắt đầu sau khi Giai đoạn 3 hoàn thành. Chúng ta sẽ xây dựng hệ thống backtesting chi tiết để kiểm tra phương pháp trên dữ liệu lịch sử thực tế.</p>
                     </CardContent>
                   </Card>
                 </CardContent>
@@ -608,12 +608,12 @@ export default function Home() {
           </Card>
         </section>
 
-        {/* GitBook Documentation */}
+        {/* Tài liệu GitBook */}
         <section className="mb-12">
           <Card className="border-slate-200 dark:border-slate-800 bg-gradient-to-r from-purple-50 to-pink-50 dark:from-purple-950/30 dark:to-pink-950/30">
             <CardHeader>
               <CardTitle className="flex items-center gap-2">
-                <span>📚</span> GitBook Documentation
+                <span>📚</span> Tài liệu GitBook
               </CardTitle>
               <CardDescription>Tài liệu Toàn diện về HITS Framework - 30+ Trang</CardDescription>
             </CardHeader>
@@ -623,14 +623,14 @@ export default function Home() {
               </p>
               <a href="/gitbook-documentation" className="w-full block">
                 <button className="w-full px-4 py-2 bg-gradient-to-r from-purple-600 to-pink-600 text-white rounded-lg font-semibold hover:from-purple-700 hover:to-pink-700 transition-all cursor-pointer">
-                  📚 Xém GitBook Documentation
+                  📚 Xém Tài liệu GitBook
                 </button>
               </a>
             </CardContent>
           </Card>
         </section>
 
-        {/* Download Section */}
+        {/* Phần Tải xuống */}
         <section className="mb-12">
           <Card className="border-slate-200 dark:border-slate-800 bg-gradient-to-br from-slate-50 to-slate-100 dark:from-slate-900 dark:to-slate-800">
             <CardHeader>
@@ -643,7 +643,7 @@ export default function Home() {
               <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
                 <Card className="border-slate-200 dark:border-slate-800">
                   <CardHeader className="pb-3">
-                    <CardTitle className="text-sm">Phase 1: Năm Phương pháp</CardTitle>
+                    <CardTitle className="text-sm">Giai đoạn 1: Năm Phương pháp</CardTitle>
                   </CardHeader>
                   <CardContent className="text-xs text-slate-600 dark:text-slate-400">
                     <p>Tài liệu chi tiết về Wyckoff, Dow, Gann, Elliott, Merrill</p>
@@ -651,7 +651,7 @@ export default function Home() {
                 </Card>
                 <Card className="border-slate-200 dark:border-slate-800">
                   <CardHeader className="pb-3">
-                    <CardTitle className="text-sm">Phase 2: Framework Tổng hợp</CardTitle>
+                    <CardTitle className="text-sm">Giai đoạn 2: Framework Tổng hợp</CardTitle>
                   </CardHeader>
                   <CardContent className="text-xs text-slate-600 dark:text-slate-400">
                     <p>Hệ thống tín hiệu, quản lý rủi ro, quy trình giao dịch</p>
