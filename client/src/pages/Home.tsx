@@ -571,43 +571,57 @@ export default function Home() {
                 HITS là phương pháp trading tổng hợp kết hợp thế mạnh của Wyckoff, Dow, Gann, Elliott Wave, và Merrill. Hệ thống này cung cấp một cách tiếp cận toàn diện với xác nhận đa chiều, quản lý rủi ro chặt chẽ, và khả năng thích ứng cao.
               </p>
               <div className="grid grid-cols-1 md:grid-cols-3 gap-4">
-                <Link href="/hits-overview">
-                  <a className="block">
-                    <Card className="border-slate-200 dark:border-slate-800 hover:shadow-lg transition-shadow cursor-pointer">
-                      <CardHeader className="pb-3">
-                        <CardTitle className="text-base">📖 Tổng quan HITS</CardTitle>
-                      </CardHeader>
-                      <CardContent className="text-sm text-slate-600 dark:text-slate-400">
-                        <p>Khám phá cấu trúc, quy trình, và phân tích thị trường của HITS</p>
-                      </CardContent>
-                    </Card>
-                  </a>
-                </Link>
-                <Link href="/hits-calculator">
-                  <a className="block">
-                    <Card className="border-slate-200 dark:border-slate-800 hover:shadow-lg transition-shadow cursor-pointer">
-                      <CardHeader className="pb-3">
-                        <CardTitle className="text-base">🧮 HITS Calculator</CardTitle>
-                      </CardHeader>
-                      <CardContent className="text-sm text-slate-600 dark:text-slate-400">
-                        <p>Công cụ tương tác để tính Signal Score và phân tích giao dịch</p>
-                      </CardContent>
-                    </Card>
-                  </a>
-                </Link>
-                <Link href="/system-requirements">
-                  <a className="block">
-                    <Card className="border-slate-200 dark:border-slate-800 hover:shadow-lg transition-shadow cursor-pointer">
-                      <CardHeader className="pb-3">
-                        <CardTitle className="text-base">📋 Yêu cầu Hệ thống</CardTitle>
-                      </CardHeader>
-                      <CardContent className="text-sm text-slate-600 dark:text-slate-400">
-                        <p>Checklist chi tiết & tình trạng hoàn thành (31%)</p>
-                      </CardContent>
-                    </Card>
-                  </a>
-                </Link>
+                <div onClick={() => window.location.href = '/hits-overview'} className="cursor-pointer">
+                  <Card className="border-slate-200 dark:border-slate-800 hover:shadow-lg transition-shadow">
+                    <CardHeader className="pb-3">
+                      <CardTitle className="text-base">📖 Tổng quan HITS</CardTitle>
+                    </CardHeader>
+                    <CardContent className="text-sm text-slate-600 dark:text-slate-400">
+                      <p>Khám phá cấu trúc, quy trình, và phân tích thị trường của HITS</p>
+                    </CardContent>
+                  </Card>
+                </div>
+                <div onClick={() => window.location.href = '/hits-calculator'} className="cursor-pointer">
+                  <Card className="border-slate-200 dark:border-slate-800 hover:shadow-lg transition-shadow">
+                    <CardHeader className="pb-3">
+                      <CardTitle className="text-base">🧮 HITS Calculator</CardTitle>
+                    </CardHeader>
+                    <CardContent className="text-sm text-slate-600 dark:text-slate-400">
+                      <p>Công cụ tương tác để tính Signal Score và phân tích giao dịch</p>
+                    </CardContent>
+                  </Card>
+                </div>
+                <div onClick={() => window.location.href = '/system-requirements'} className="cursor-pointer">
+                  <Card className="border-slate-200 dark:border-slate-800 hover:shadow-lg transition-shadow">
+                    <CardHeader className="pb-3">
+                      <CardTitle className="text-base">📋 Yêu cầu Hệ thống</CardTitle>
+                    </CardHeader>
+                    <CardContent className="text-sm text-slate-600 dark:text-slate-400">
+                      <p>Checklist chi tiết & tình trạng hoàn thành (31%)</p>
+                    </CardContent>
+                  </Card>
+                </div>
               </div>
+            </CardContent>
+          </Card>
+        </section>
+
+        {/* GitBook Documentation */}
+        <section className="mb-12">
+          <Card className="border-slate-200 dark:border-slate-800 bg-gradient-to-r from-purple-50 to-pink-50 dark:from-purple-950/30 dark:to-pink-950/30">
+            <CardHeader>
+              <CardTitle className="flex items-center gap-2">
+                <span>📚</span> GitBook Documentation
+              </CardTitle>
+              <CardDescription>Tài liệu Toàn diện về HITS Framework - 30+ Trang</CardDescription>
+            </CardHeader>
+            <CardContent className="space-y-4">
+              <p className="text-slate-700 dark:text-slate-300">
+                Tài liệu GitBook toàn diện bao gồm tất cả kiến thức về HITS Framework, từ giới thiệu, 5 phương pháp trading, framework lý thuyết tổng hợp, phân tích thị trường, đến triển khai và backtesting.
+              </p>
+              <button onClick={() => window.location.href = '/gitbook-documentation'} className="w-full px-4 py-2 bg-gradient-to-r from-purple-600 to-pink-600 text-white rounded-lg font-semibold hover:from-purple-700 hover:to-pink-700 transition-all">
+                📚 Xem GitBook Documentation
+              </button>
             </CardContent>
           </Card>
         </section>

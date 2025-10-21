@@ -9,6 +9,7 @@ import Phase2Framework from "./pages/Phase2Framework";
 import HITSCalculator from "./pages/HITSCalculator";
 import HITSOverview from "./pages/HITSOverview";
 import SystemRequirements from "./pages/SystemRequirements";
+import GitBookDocumentation from "./pages/GitBookDocumentation";
 
 function Router() {
   return (
@@ -18,6 +19,7 @@ function Router() {
       <Route path={"/hits-overview"} component={HITSOverview} />
       <Route path={"/hits-calculator"} component={HITSCalculator} />
       <Route path={"/system-requirements"} component={SystemRequirements} />
+      <Route path={"/gitbook-documentation"} component={GitBookDocumentation} />
       <Route path={"/404"} component={NotFound} />
       {/* Final fallback route */}
       <Route component={NotFound} />
