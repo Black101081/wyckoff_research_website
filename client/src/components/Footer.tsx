@@ -24,7 +24,9 @@ export default function Footer() {
     {
       section: "Tài liệu & Checklist",
       links: [
+        { name: "Kiến thức & Kỹ năng", path: "/knowledge-skills-details" },
         { name: "Yêu cầu Hệ thống", path: "/system-requirements" },
+        { name: "GitBook Documentation", path: "/gitbook-documentation" },
       ]
     }
   ];
