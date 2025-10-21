@@ -10,17 +10,17 @@ export default function NewHome() {
         {/* Hero Section */}
         <div className="text-center space-y-4 py-12">
           <h1 className="text-5xl font-bold text-slate-900 dark:text-white">
-            Trading Methods Research
+            Nghiên cứu Phương pháp Giao dịch & HITS Framework
           </h1>
           <p className="text-xl text-slate-600 dark:text-slate-400 max-w-2xl mx-auto">
-            Comprehensive study of trading methods and development of HITS (Harmonic Integrated Trading System)
+            Nghiên cứu toàn diện về các phương pháp giao dịch và phát triển HITS (Hệ thống Giao dịch Tích hợp Hài hòa)
           </p>
           <div className="flex gap-4 justify-center pt-4">
             <a href="/documentation" className="px-6 py-3 bg-blue-600 text-white rounded-lg hover:bg-blue-700 transition-colors font-semibold flex items-center gap-2">
-              Start Learning <ArrowRight size={20} />
+              Bắt đầu Học tập <ArrowRight size={20} />
             </a>
             <a href="/hits" className="px-6 py-3 border border-slate-300 dark:border-slate-600 rounded-lg hover:bg-slate-50 dark:hover:bg-slate-800 transition-colors font-semibold">
-              View HITS
+              Xem HITS
             </a>
           </div>
         </div>
@@ -34,29 +34,29 @@ export default function NewHome() {
                 <div className="w-12 h-12 bg-blue-100 dark:bg-blue-900/30 rounded-lg flex items-center justify-center">
                   <BookOpen size={24} className="text-blue-600 dark:text-blue-400" />
                 </div>
-                <CardTitle className="text-xl">📚 Documentation</CardTitle>
+                <CardTitle className="text-xl">📚 Tài liệu</CardTitle>
               </div>
             </CardHeader>
             <CardContent className="space-y-4">
               <p className="text-slate-600 dark:text-slate-400">
-                Comprehensive knowledge base with scientific organization. Learn about trading methods, framework theory, market analysis, and more.
+                Cơ sở kiến thức toàn diện với tổ chức khoa học. Tìm hiểu về các phương pháp giao dịch, lý thuyết framework, phân tích thị trường, và nhiều hơn nữa.
               </p>
               <div className="space-y-2">
                 <div className="flex items-center gap-2 text-sm text-slate-700 dark:text-slate-300">
                   <span className="w-2 h-2 bg-blue-500 rounded-full"></span>
-                  7 Main Sections
+                  7 Phần chính
                 </div>
                 <div className="flex items-center gap-2 text-sm text-slate-700 dark:text-slate-300">
                   <span className="w-2 h-2 bg-blue-500 rounded-full"></span>
-                  30+ Pages
+                  30+ Trang
                 </div>
                 <div className="flex items-center gap-2 text-sm text-slate-700 dark:text-slate-300">
                   <span className="w-2 h-2 bg-blue-500 rounded-full"></span>
-                  5 Trading Methods
+                  5 Phương pháp Giao dịch
                 </div>
               </div>
               <a href="/documentation" className="block mt-4 p-3 bg-blue-50 dark:bg-blue-900/20 rounded-lg text-blue-600 dark:text-blue-400 hover:bg-blue-100 dark:hover:bg-blue-900/30 transition-colors text-center font-semibold">
-                Explore Documentation →
+                Khám phá Tài liệu →
               </a>
             </CardContent>
           </Card>
@@ -68,29 +68,29 @@ export default function NewHome() {
                 <div className="w-12 h-12 bg-green-100 dark:bg-green-900/30 rounded-lg flex items-center justify-center">
                   <CheckSquare size={24} className="text-green-600 dark:text-green-400" />
                 </div>
-                <CardTitle className="text-xl">✅ Tasks</CardTitle>
+                <CardTitle className="text-xl">✅ Công việc</CardTitle>
               </div>
             </CardHeader>
             <CardContent className="space-y-4">
               <p className="text-slate-600 dark:text-slate-400">
-                Project management and progress tracking. Monitor research progress, checklist completion, and development milestones.
+                Quản lý dự án và theo dõi tiến độ. Giám sát tiến độ nghiên cứu, hoàn thành checklist, và các mốc phát triển.
               </p>
               <div className="space-y-2">
                 <div className="flex items-center gap-2 text-sm text-slate-700 dark:text-slate-300">
                   <span className="w-2 h-2 bg-green-500 rounded-full"></span>
-                  50% Overall Progress
+                  50% Tiến độ Chung
                 </div>
                 <div className="flex items-center gap-2 text-sm text-slate-700 dark:text-slate-300">
                   <span className="w-2 h-2 bg-green-500 rounded-full"></span>
-                  4 Categories
+                  4 Danh mục
                 </div>
                 <div className="flex items-center gap-2 text-sm text-slate-700 dark:text-slate-300">
                   <span className="w-2 h-2 bg-green-500 rounded-full"></span>
-                  Detailed Checklist
+                  Checklist Chi tiết
                 </div>
               </div>
               <a href="/tasks" className="block mt-4 p-3 bg-green-50 dark:bg-green-900/20 rounded-lg text-green-600 dark:text-green-400 hover:bg-green-100 dark:hover:bg-green-900/30 transition-colors text-center font-semibold">
-                View Tasks →
+                Xem Công việc →
               </a>
             </CardContent>
           </Card>
@@ -107,24 +107,24 @@ export default function NewHome() {
             </CardHeader>
             <CardContent className="space-y-4">
               <p className="text-slate-600 dark:text-slate-400">
-                The final product - Harmonic Integrated Trading System. Framework, calculator, backtesting results, and trading guidelines.
+                Sản phẩm cuối cùng - Hệ thống Giao dịch Tích hợp Hài hòa. Framework, máy tính, kết quả backtesting, và hướng dẫn giao dịch.
               </p>
               <div className="space-y-2">
                 <div className="flex items-center gap-2 text-sm text-slate-700 dark:text-slate-300">
                   <span className="w-2 h-2 bg-purple-500 rounded-full"></span>
-                  Signal Score System
+                  Hệ thống Signal Score
                 </div>
                 <div className="flex items-center gap-2 text-sm text-slate-700 dark:text-slate-300">
                   <span className="w-2 h-2 bg-purple-500 rounded-full"></span>
-                  Interactive Calculator
+                  Máy tính Tương tác
                 </div>
                 <div className="flex items-center gap-2 text-sm text-slate-700 dark:text-slate-300">
                   <span className="w-2 h-2 bg-purple-500 rounded-full"></span>
-                  78% Avg Return (BTC)
+                  78% Lợi nhuận Trung bình (BTC)
                 </div>
               </div>
               <a href="/hits" className="block mt-4 p-3 bg-purple-50 dark:bg-purple-900/20 rounded-lg text-purple-600 dark:text-purple-400 hover:bg-purple-100 dark:hover:bg-purple-900/30 transition-colors text-center font-semibold">
-                Discover HITS →
+                Khám phá HITS →
               </a>
             </CardContent>
           </Card>
@@ -133,25 +133,25 @@ export default function NewHome() {
         {/* Quick Stats */}
         <Card className="border-slate-200 dark:border-slate-800 bg-gradient-to-br from-slate-50 to-slate-100 dark:from-slate-900 dark:to-slate-800">
           <CardHeader>
-            <CardTitle className="text-2xl">📊 Project Statistics</CardTitle>
+            <CardTitle className="text-2xl">📊 Thống kê Dự án</CardTitle>
           </CardHeader>
           <CardContent>
             <div className="grid grid-cols-2 md:grid-cols-4 gap-6">
               <div className="text-center">
                 <div className="text-3xl font-bold text-blue-600 dark:text-blue-400">5</div>
-                <div className="text-sm text-slate-600 dark:text-slate-400 mt-1">Trading Methods</div>
+                <div className="text-sm text-slate-600 dark:text-slate-400 mt-1">Phương pháp Giao dịch</div>
               </div>
               <div className="text-center">
                 <div className="text-3xl font-bold text-purple-600 dark:text-purple-400">4</div>
-                <div className="text-sm text-slate-600 dark:text-slate-400 mt-1">Market Types</div>
+                <div className="text-sm text-slate-600 dark:text-slate-400 mt-1">Loại Thị trường</div>
               </div>
               <div className="text-center">
                 <div className="text-3xl font-bold text-green-600 dark:text-green-400">30+</div>
-                <div className="text-sm text-slate-600 dark:text-slate-400 mt-1">Documentation Pages</div>
+                <div className="text-sm text-slate-600 dark:text-slate-400 mt-1">Trang Tài liệu</div>
               </div>
               <div className="text-center">
                 <div className="text-3xl font-bold text-orange-600 dark:text-orange-400">50%</div>
-                <div className="text-sm text-slate-600 dark:text-slate-400 mt-1">Progress</div>
+                <div className="text-sm text-slate-600 dark:text-slate-400 mt-1">Tiến độ</div>
               </div>
             </div>
           </CardContent>
@@ -161,25 +161,25 @@ export default function NewHome() {
         <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
           <Card className="border-slate-200 dark:border-slate-800">
             <CardHeader>
-              <CardTitle>🔬 Research Focus</CardTitle>
+              <CardTitle>🔬 Trọng tâm Nghiên cứu</CardTitle>
             </CardHeader>
             <CardContent className="space-y-3">
               <ul className="space-y-2">
                 <li className="flex items-center gap-2">
                   <span className="text-blue-500">✓</span>
-                  <span className="text-slate-700 dark:text-slate-300">Comprehensive analysis of 5 trading methods</span>
+                  <span className="text-slate-700 dark:text-slate-300">Phân tích toàn diện 5 phương pháp giao dịch</span>
                 </li>
                 <li className="flex items-center gap-2">
                   <span className="text-blue-500">✓</span>
-                  <span className="text-slate-700 dark:text-slate-300">Integration framework with Signal Score</span>
+                  <span className="text-slate-700 dark:text-slate-300">Framework tích hợp với Signal Score</span>
                 </li>
                 <li className="flex items-center gap-2">
                   <span className="text-blue-500">✓</span>
-                  <span className="text-slate-700 dark:text-slate-300">Market analysis for 4 different markets</span>
+                  <span className="text-slate-700 dark:text-slate-300">Phân tích thị trường cho 4 loại thị trường khác nhau</span>
                 </li>
                 <li className="flex items-center gap-2">
                   <span className="text-blue-500">✓</span>
-                  <span className="text-slate-700 dark:text-slate-300">Backtesting with verified results</span>
+                  <span className="text-slate-700 dark:text-slate-300">Backtesting với kết quả được xác minh</span>
                 </li>
               </ul>
             </CardContent>
@@ -187,25 +187,25 @@ export default function NewHome() {
 
           <Card className="border-slate-200 dark:border-slate-800">
             <CardHeader>
-              <CardTitle>🎯 Key Achievements</CardTitle>
+              <CardTitle>🎯 Thành tựu Chính</CardTitle>
             </CardHeader>
             <CardContent className="space-y-3">
               <ul className="space-y-2">
                 <li className="flex items-center gap-2">
                   <span className="text-green-500">✓</span>
-                  <span className="text-slate-700 dark:text-slate-300">78.4% annual return on BTC/USD</span>
+                  <span className="text-slate-700 dark:text-slate-300">78.4% lợi nhuận hàng năm trên BTC/USD</span>
                 </li>
                 <li className="flex items-center gap-2">
                   <span className="text-green-500">✓</span>
-                  <span className="text-slate-700 dark:text-slate-300">24.1% annual return on EUR/USD</span>
+                  <span className="text-slate-700 dark:text-slate-300">24.1% lợi nhuận hàng năm trên EUR/USD</span>
                 </li>
                 <li className="flex items-center gap-2">
                   <span className="text-green-500">✓</span>
-                  <span className="text-slate-700 dark:text-slate-300">Interactive HITS Calculator tool</span>
+                  <span className="text-slate-700 dark:text-slate-300">Công cụ Máy tính HITS Tương tác</span>
                 </li>
                 <li className="flex items-center gap-2">
                   <span className="text-green-500">✓</span>
-                  <span className="text-slate-700 dark:text-slate-300">Complete documentation & guidelines</span>
+                  <span className="text-slate-700 dark:text-slate-300">Tài liệu đầy đủ & hướng dẫn chi tiết</span>
                 </li>
               </ul>
             </CardContent>

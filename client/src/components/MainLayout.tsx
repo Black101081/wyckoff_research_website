@@ -11,9 +11,9 @@ export default function MainLayout({ children, currentSection = 'home' }: MainLa
   const [sidebarOpen, setSidebarOpen] = useState(true);
 
   const navItems = [
-    { id: 'home', label: 'Home', icon: Home, href: '/' },
-    { id: 'documentation', label: 'Documentation', icon: BookOpen, href: '/documentation' },
-    { id: 'tasks', label: 'Tasks', icon: CheckSquare, href: '/tasks' },
+    { id: 'home', label: 'Trang chủ', icon: Home, href: '/' },
+    { id: 'documentation', label: 'Tài liệu', icon: BookOpen, href: '/documentation' },
+    { id: 'tasks', label: 'Công việc', icon: CheckSquare, href: '/tasks' },
     { id: 'hits', label: 'HITS', icon: Target, href: '/hits' },
   ];
 

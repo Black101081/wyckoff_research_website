@@ -2,9 +2,11 @@ import { COOKIE_NAME } from "@shared/const";
 import { getSessionCookieOptions } from "./_core/cookies";
 import { systemRouter } from "./_core/systemRouter";
 import { publicProcedure, router } from "./_core/trpc";
+import { contentRouter } from "./routes/content";
 
 export const appRouter = router({
   system: systemRouter,
+  content: contentRouter,
 
   auth: router({
     me: publicProcedure.query(opts => opts.ctx.user),
