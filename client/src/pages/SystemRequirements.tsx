@@ -4,6 +4,7 @@ import { Progress } from "@/components/ui/progress";
 import { ArrowLeft, CheckCircle2, AlertCircle, Clock } from "lucide-react";
 import { useState } from "react";
 import { Link } from "wouter";
+import Footer from "@/components/Footer";
 
 export default function SystemRequirements() {
   const [expandedSections, setExpandedSections] = useState<Record<string, boolean>>({});
@@ -323,15 +324,7 @@ export default function SystemRequirements() {
         </Card>
       </main>
 
-      {/* Footer */}
-      <footer className="border-t border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-950 mt-16">
-        <div className="container mx-auto px-4 py-8">
-          <div className="text-center text-sm text-slate-600 dark:text-slate-400">
-            <p>© 2025 Trading System Requirements Checklist</p>
-            <p className="mt-2">Hướng dẫn Xây dựng Hệ thống Trading Hoàn chỉnh</p>
-          </div>
-        </div>
-      </footer>
+      <Footer />
     </div>
   );
 }

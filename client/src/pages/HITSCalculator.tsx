@@ -4,6 +4,7 @@ import { Button } from "@/components/ui/button";
 import { ArrowLeft, RotateCcw, Download } from "lucide-react";
 import { useState } from "react";
 import { Link } from "wouter";
+import Footer from "@/components/Footer";
 
 interface SignalState {
   wyckoff: boolean;
@@ -490,15 +491,7 @@ export default function HITSCalculator() {
         )}
       </main>
 
-      {/* Footer */}
-      <footer className="border-t border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-950 mt-16">
-        <div className="container mx-auto px-4 py-8">
-          <div className="text-center text-sm text-slate-600 dark:text-slate-400">
-            <p>© 2025 HITS - Harmonic Integrated Trading System</p>
-            <p className="mt-2">Công cụ Tương tác để Nghiên cứu Framework</p>
-          </div>
-        </div>
-      </footer>
+      <Footer />
     </div>
   );
 }

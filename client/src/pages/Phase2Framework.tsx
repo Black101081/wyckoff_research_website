@@ -3,6 +3,7 @@ import { Badge } from "@/components/ui/badge";
 import { Tabs, TabsContent, TabsList, TabsTrigger } from "@/components/ui/tabs";
 import { ArrowLeft } from "lucide-react";
 import { Link } from "wouter";
+import Footer from "@/components/Footer";
 
 export default function Phase2Framework() {
   return (
@@ -675,16 +676,7 @@ export default function Phase2Framework() {
         </Tabs>
       </main>
 
-      {/* Footer */}
-      <footer className="border-t border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-950 mt-16">
-        <div className="container mx-auto px-4 py-8">
-          <div className="text-center text-sm text-slate-600 dark:text-slate-400">
-            <p>© 2025 Trading Methods Research. All rights reserved.</p>
-            <p className="mt-2">Phase 2: Framework Lý thuyết Tổng hợp</p>
-            <p className="mt-2">Tác giả: Manus AI | Ngày: 21 tháng 10 năm 2025</p>
-          </div>
-        </div>
-      </footer>
+      <Footer />
     </div>
   );
 }

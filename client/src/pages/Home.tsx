@@ -5,6 +5,7 @@ import { Progress } from "@/components/ui/progress";
 import { CheckCircle2, Circle, AlertCircle } from "lucide-react";
 import { useState } from "react";
 import { Link } from "wouter";
+import Footer from "@/components/Footer";
 
 export default function Home() {
   const [expandedSections, setExpandedSections] = useState<Record<string, boolean>>({});
@@ -644,16 +645,7 @@ export default function Home() {
         </section>
       </main>
 
-      {/* Footer */}
-      <footer className="border-t border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-950 mt-16">
-        <div className="container mx-auto px-4 py-8">
-          <div className="text-center text-sm text-slate-600 dark:text-slate-400">
-            <p>© 2025 Trading Methods Research. All rights reserved.</p>
-            <p className="mt-2">Lộ trình Nghiên cứu Phương pháp Trading Tổng hợp</p>
-            <p className="mt-2">Phiên bản 4.0 - Với Dashboard Tiến độ</p>
-          </div>
-        </div>
-      </footer>
+      <Footer />
     </div>
   );
 }

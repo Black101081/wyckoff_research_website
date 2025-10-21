@@ -1,9 +1,11 @@
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "@/components/ui/card";
 import { Badge } from "@/components/ui/badge";
+import { Tabs, TabsContent, TabsList, TabsTrigger } from "@/components/ui/tabs";
 import { Button } from "@/components/ui/button";
-import { ArrowLeft, BookOpen, Calculator, Zap } from "lucide-react";
+import { ArrowLeft, BookOpen, Zap, Calculator } from "lucide-react";
 import { useState } from "react";
 import { Link } from "wouter";
+import Footer from "@/components/Footer";
 
 export default function HITSOverview() {
   const [activeTab, setActiveTab] = useState("overview");
@@ -378,15 +380,7 @@ export default function HITSOverview() {
         </div>
       </main>
 
-      {/* Footer */}
-      <footer className="border-t border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-950 mt-16">
-        <div className="container mx-auto px-4 py-8">
-          <div className="text-center text-sm text-slate-600 dark:text-slate-400">
-            <p>© 2025 HITS - Harmonic Integrated Trading System</p>
-            <p className="mt-2">Phương pháp Trading Tổng hợp Kết hợp 5 Phương pháp Hàng đầu</p>
-          </div>
-        </div>
-      </footer>
+      <Footer />
     </div>
   );
 }
