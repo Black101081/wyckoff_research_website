@@ -15,6 +15,13 @@ export default function Footer() {
       ]
     },
     {
+      section: "Phase 3 & 4",
+      links: [
+        { name: "Phase 3: Phân tích Thị trường", path: "/phase-3-market-analysis" },
+        { name: "Phase 4: Backtesting", path: "/phase-4-backtesting" },
+      ]
+    },
+    {
       section: "HITS System",
       links: [
         { name: "HITS Overview", path: "/hits-overview" },

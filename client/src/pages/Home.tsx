@@ -257,9 +257,17 @@ export default function Home() {
                       <CardTitle className="text-2xl">Phase 2: Framework Lý thuyết Tổng hợp</CardTitle>
                       <CardDescription>Kết hợp thế mạnh của 5 phương pháp thành một hệ thống giao dịch</CardDescription>
                     </div>
-                    <Link href="/phase-2-framework">
-                      <a className="px-4 py-2 bg-blue-500 text-white rounded hover:bg-blue-600 text-sm font-medium">Xem Chi tiết →</a>
-                    </Link>
+                    <div className="flex gap-2">
+                      <Link href="/phase-2-framework">
+                        <a className="px-4 py-2 bg-blue-500 text-white rounded hover:bg-blue-600 text-sm font-medium">Phase 2 →</a>
+                      </Link>
+                      <Link href="/phase-3-market-analysis">
+                        <a className="px-4 py-2 bg-green-500 text-white rounded hover:bg-green-600 text-sm font-medium">Phase 3 →</a>
+                      </Link>
+                      <Link href="/phase-4-backtesting">
+                        <a className="px-4 py-2 bg-purple-500 text-white rounded hover:bg-purple-600 text-sm font-medium">Phase 4 →</a>
+                      </Link>
+                    </div>
                   </div>
                 </CardHeader>
                 <CardContent className="space-y-6">
