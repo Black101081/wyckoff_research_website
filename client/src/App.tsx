@@ -17,7 +17,24 @@ import KnowledgeSkillsDetails from "./pages/KnowledgeSkillsDetails";
 function Router() {
   return (
     <Switch>
-      <Route path={"/"} component={Home} />
+      {/* Home */}
+      <Route path={""} component={Home} />
+      
+      {/* Learning Paths */}
+      <Route path={"/learning/phase-1"} component={Home} />
+      <Route path={"/learning/phase-2"} component={Phase2Framework} />
+      <Route path={"/learning/phase-3"} component={Phase3MarketAnalysis} />
+      <Route path={"/learning/knowledge-skills"} component={KnowledgeSkillsDetails} />
+      
+      {/* Tools */}
+      <Route path={"/tools/calculator"} component={HITSCalculator} />
+      <Route path={"/tools/overview"} component={HITSOverview} />
+      
+      {/* Resources */}
+      <Route path={"/resources/gitbook"} component={GitBookDocumentation} />
+      <Route path={"/resources/checklist"} component={SystemRequirements} />
+      
+      {/* Legacy routes for backward compatibility */}
       <Route path={"/phase-2-framework"} component={Phase2Framework} />
       <Route path={"/phase-3-market-analysis"} component={Phase3MarketAnalysis} />
       <Route path={"/phase-4-backtesting"} component={Phase4Backtesting} />
@@ -26,6 +43,8 @@ function Router() {
       <Route path={"/system-requirements"} component={SystemRequirements} />
       <Route path={"/gitbook-documentation"} component={GitBookDocumentation} />
       <Route path={"/knowledge-skills-details"} component={KnowledgeSkillsDetails} />
+      
+      {/* Error pages */}
       <Route path={"/404"} component={NotFound} />
       {/* Final fallback route */}
       <Route component={NotFound} />
